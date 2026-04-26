@@ -4,7 +4,6 @@ A modern, responsive React web application that features two premium calculator 
 
 ## ✨ Features
 
-- **Gen-Z Aurora Home Screen**: A stunning landing page featuring an ultra-dark background with subtle magenta and purple ambient glows, vibrant text gradients, and glassmorphic selection cards with dynamic hover elevations.
 - **Unified Logic (`useCalculator`)**: Both calculators share the exact same brain! A custom hook manages state, builds the mathematical expressions, and safely evaluates the final result.
 - **Expression-Based Display**: Unlike simple calculators where numbers disappear after pressing an operator, this app displays your entire typed expression (e.g., `10+20+30`) until you hit `=`.
 - **Smart Line Wrapping**: Employs zero-width spaces to ensure that extremely long calculations will smartly wrap onto the next line **only** at the mathematical operators, never splitting a number in half.
@@ -57,5 +56,4 @@ Make sure you have Node.js and npm installed on your machine.
 - Managing string manipulation for mathematical expressions and safely evaluating them in JavaScript.
 - Controlling word-breaks and typography layouts dynamically.
 
----
-*Created with ❤️ using React and Vite.*
+
