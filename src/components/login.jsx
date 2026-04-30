@@ -3,7 +3,8 @@ import React from 'react'
 const login = () => {
   return (
     <div>
-      <h1>Hello</h1>
+        <h2>I am Satish Patil </h2>
+        <h3>Lead of the Project Team</h3>
     </div>
   )
 }
